@@ -15,7 +15,7 @@
 <a class="card" href="https://jdomd.itch.io/webslingermobile"><div class="card-top"><h3>Webslinger Mobile</h3><span aria-hidden="true">↗</span></div><p>Play WebslingerMobile on itch.io.</p></a>
 </div></section>
 <p id="offline-status" role="status" class="status"></p></main>
-<footer><details><summary>Install</summary><p>iPhone: Safari → Share → Add to Home Screen.<br>Android: browser menu → Install app.<br>The hub works offline after an online visit. Linked apps manage their own offline support.</p></details><a href="https://github.com/defeldx14/domshop">GitHub ↗</a><a href="http://10.0.0.113:8080/mobile.html" aria-label="Local workshop" title="Local workshop" style="display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;text-decoration:none;color:inherit">·</a></footer><div id="domshop-mini-skyline">
+<footer><details><summary>Install</summary><p>iPhone: Safari → Share → Add to Home Screen.<br>Android: browser menu → Install app.<br>The hub works offline after an online visit. Linked apps manage their own offline support.</p></details><a href="https://github.com/defeldx14/domshop">GitHub ↗</a></footer><div id="domshop-mini-skyline">
   <div class="skyline-product" aria-label="Dom’s Workshop interactive skyline">
     <div class="skyline-scene">
       <canvas aria-hidden="true"></canvas>
@@ -47,7 +47,7 @@
     </section>
   </div>
 </div>
-</div><script src="./script.js?v=7" defer></script><script src="./skyline.js?v=2" defer></script></body></html>
+</div><script src="./script.js?v=7" defer></script><script src="./skyline.js?v=2" defer></script><script>(()=>{const title=document.querySelector('header h1 a');let taps=0,timer;title.addEventListener('click',e=>{if(e.detail===0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();clearTimeout(timer);if(++taps===5){taps=0;location.href='http://10.0.0.113:8080/mobile.html';return;}timer=setTimeout(()=>{const single=taps===1;taps=0;if(single)window.scrollTo({top:0,behavior:'smooth'});},650);});})();</script></body></html>
 
 
 
